@@ -4,6 +4,11 @@ The toolchain and the VS Code extension have [separate version numbers](CONTRIBU
 
 ## Toolchain
 
+### [0.5.7] - 2026-12-06
+
+- A page file can include component tables from a `.components.toml` file, which pages can share. A locked page also locks the components it includes, unless its include sets `follow_page_lock = false`.
+- The error for two objects with one name now gives the line of the second one's table.
+
 ### [0.5.6] - 2026-11-23
 
 - `nxwright compile` now compiles a `for` with a method call in its first part.
@@ -287,6 +292,10 @@ nxwright now takes your app all the way to the screen, on Windows, Linux, and ma
 First public release.
 
 ## VS Code extension
+
+### [0.3.20] - 2026-12-06
+
+- The page preview and the side bar open an included component's table in its `.components.toml` file.
 
 ### [0.3.19] - 2026-11-11
 
